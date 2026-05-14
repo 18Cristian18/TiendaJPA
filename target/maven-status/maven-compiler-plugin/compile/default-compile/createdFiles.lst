@@ -1,4 +1,7 @@
-com\mycompany\tiendajpa\App.class
 modelo\Main.class
 modelo\Cliente.class
 modelo\Pedido.class
+modelo\Proveedor.class
+com\mycompany\tiendajpa\App.class
+modelo\Videojuego.class
+modelo\Categoria.class
